@@ -14,7 +14,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: 'Mohan Singh Rajawat | Backend Developer',
-  description: 'Backend/Full Stack Developer with 3+ years of experience building scalable web applications using Laravel, Node.js, and cloud technologies.',
+  description: 'Backend Software Developer with 3+ years of experience building scalable web applications with PHP, CodeIgniter, Laravel, Node.js, and MySQL.',
   generator: 'v0.app',
   icons: {
     icon: [

@@ -9,7 +9,7 @@ const skillCategories = [
   },
   {
     category: 'Frontend',
-    skills: ['JavaScript', 'ES6+', 'React', 'HTML5', 'CSS3', 'Tailwind CSS'],
+    skills: ['JavaScript (ES6+)', 'React Native', 'HTML5', 'CSS3', 'Bootstrap'],
   },
   {
     category: 'Databases',
@@ -17,11 +17,11 @@ const skillCategories = [
   },
   {
     category: 'Tools & Cloud',
-    skills: ['Git', 'Docker', 'AWS', 'Linux', 'Nginx'],
+    skills: ['Git', 'AWS', 'Linux', 'Postman', 'Agile / Scrum'],
   },
   {
-    category: 'AI & Dev Tools',
-    skills: ['Antigravity', 'ChatGPT', 'Cursor', 'Postman', 'Supabase', 'Vercel', 'Netlify'],
+    category: 'Soft Skills',
+    skills: ['Problem-solving', 'Communication', 'Collaboration', 'Adaptability', 'Stakeholder Management'],
   },
 ];
 

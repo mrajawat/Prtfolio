@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { ArrowUpRight, Github, Linkedin, Mail } from 'lucide-react';
+import { Download, Github, Linkedin, Mail } from 'lucide-react';
 import FloatingIconsBg from './TechFloatingIcons';
 import { SITE_CONFIG } from '@/lib/constants';
 
@@ -35,12 +35,12 @@ const Hero = () => {
             transition={{ delay: 0.2 }}
             className="inline-flex items-center gap-2 mb-7 px-3 py-1.5 border rounded-sm text-xs font-semibold uppercase tracking-widest"
             style={{
-              background: 'rgba(224,45,27,0.10)',
-              borderColor: 'rgba(224,45,27,0.30)',
-              color: '#e05030',
+              background: 'rgba(34,197,94,0.10)',
+              borderColor: 'rgba(34,197,94,0.35)',
+              color: '#4ade80',
             }}
           >
-            <span className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse" />
+            <span className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
             Available for work
           </motion.div>
 
@@ -92,8 +92,8 @@ const Hero = () => {
             transition={{ delay: 0.5 }}
             className="text-base text-white/50 leading-relaxed max-w-lg mb-11 font-light"
           >
-            Crafting robust, scalable applications with a focus on clean architecture.
-            Specialized in Laravel, Node.js, and cloud infrastructure.
+            Building scalable, reliable web applications and REST APIs.
+            Specialized in PHP, CodeIgniter, Laravel, Node.js, and MySQL.
           </motion.p>
 
           {/* CTA buttons */}
@@ -103,14 +103,15 @@ const Hero = () => {
             transition={{ delay: 0.6 }}
             className="flex flex-wrap items-center gap-4 mb-14"
           >
-            <button
-              onClick={() => scrollToSection('projects')}
+            <a
+              href="/Mohan_Singh_Rajawat_Resume.pdf"
+              download="Mohan_Singh_Rajawat_Resume.pdf"
               className="inline-flex items-center gap-3 px-7 py-3.5 text-xs font-semibold uppercase tracking-widest text-white rounded-sm transition-all hover:opacity-90 hover:-translate-y-0.5"
               style={{ background: 'linear-gradient(135deg, #e02d1b 0%, #f07030 100%)' }}
             >
-              View My Work
-              <ArrowUpRight className="w-4 h-4" />
-            </button>
+              Download Resume
+              <Download className="w-4 h-4" />
+            </a>
 
             <button
               onClick={() => scrollToSection('contact')}
@@ -130,7 +131,7 @@ const Hero = () => {
           >
             {[
               { num: '3+', label: 'Years Experience' },
-              { num: '20+', label: 'Projects Shipped' },
+              { num: '25%', label: 'Performance Gain' },
               { num: '10+', label: 'Technologies' },
             ].map((stat, i) => (
               <div

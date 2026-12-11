@@ -4,33 +4,51 @@ import { motion } from 'framer-motion';
 
 const experiences = [
   {
-    period: '2024 - Present',
-    title: 'Senior Backend Developer',
-    company: 'Tech Solutions Inc.',
+    period: 'Feb 2026 - Present',
+    title: 'Laravel Backend Developer',
+    company: 'Neologicx Resources · Bikaner, India',
     achievements: [
-      'Lead backend architecture for microservices platform serving 100k+ users',
-      'Improved API response time by 40% through optimization and caching strategies',
-      'Mentored junior developers and established coding best practices',
+      'Built 15+ production REST APIs and admin systems for mining, logistics, agri-trade, manufacturing, dairy and automotive businesses',
+      'Developed ERPs covering payroll, shift and attendance management, fleet compliance, inventory and dispatch',
+      'Built a Razorpay-powered automotive marketplace with secure payment flows',
+      'Delivered a commodity trading platform with full revision history and audit trails',
+      'Work across PHP/Laravel, MySQL, Firebase and Razorpay, with Angular, Next.js and NestJS on the frontend and Node side',
+      'Deploy and maintain production applications on cPanel hosting',
     ],
   },
   {
-    period: '2022 - 2024',
-    title: 'Full Stack Developer',
-    company: 'Digital Systems Ltd.',
+    period: 'Apr 2025 - Jan 2026',
+    title: 'Software Developer',
+    company: 'Schoolpad Technologies · Mohali, India',
     achievements: [
-      'Developed ERP system serving 50+ organizations',
-      'Achieved 25% performance improvement in critical database queries',
-      'Built REST APIs handling 10k+ requests per day',
+      'Developed and maintained scalable full-stack web applications using PHP, JavaScript, CodeIgniter, and MySQL, ensuring high availability and performance',
+      'Collaborated with UI/UX designers and frontend developers to deliver responsive, intuitive user interfaces',
+      'Actively participated in code reviews, sprint planning, and Agile ceremonies',
+      'Independently debugged and resolved production issues, minimizing downtime and improving system reliability',
+      'Implemented process improvements and automation solutions, increasing overall team productivity by 15%',
     ],
   },
   {
-    period: '2021 - 2022',
-    title: 'Junior Backend Developer',
-    company: 'StartUp Innovations',
+    period: 'Dec 2022 - Apr 2025',
+    title: 'Software Developer',
+    company: 'Code Brigade Network · Mohali, India',
     achievements: [
-      'Developed school management system used by 30+ institutions',
-      'Worked with Laravel and MySQL to build robust database solutions',
-      'Collaborated with cross-functional teams in an agile environment',
+      'Developed and maintained scalable full-stack web applications using PHP, JavaScript, CodeIgniter, and MySQL',
+      'Assisted in backend and database development for ERP and school management systems',
+      'Designed, implemented, and consumed RESTful APIs for web and mobile application features',
+      'Wrote clean, maintainable, well-documented code following coding standards and best practices',
+      'Optimized SQL queries and backend workflows, improving application performance by 25%',
+    ],
+  },
+  {
+    period: 'Jul 2022 - Dec 2022',
+    title: 'Software Developer Intern',
+    company: 'CS Soft Solution Pvt. Ltd · Mohali, India',
+    achievements: [
+      'Developed JavaScript-based mobile application components using React Native',
+      'Integrated third-party APIs, enhancing application functionality and data accessibility',
+      'Collaborated with backend developers to ensure smooth frontend-backend communication',
+      'Improved navigation and UI responsiveness for a better user experience',
     ],
   },
 ];
@@ -81,7 +99,7 @@ export default function Experience() {
               >
                 {/* Timeline line */}
                 {index !== experiences.length - 1 && (
-                  <div className="absolute left-6 top-16 w-0.5 h-24 bg-gradient-to-b from-primary to-primary/20" />
+                  <div className="absolute left-6 top-14 -bottom-8 w-0.5 bg-gradient-to-b from-primary to-primary/20" />
                 )}
 
                 <div className="flex gap-6">

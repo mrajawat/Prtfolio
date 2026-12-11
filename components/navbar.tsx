@@ -2,13 +2,14 @@
 
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import Image from 'next/image';
 const navLinks = [
   { name: 'About', href: '#about' },
   { name: 'Skills', href: '#skills' },
   { name: 'Experience', href: '#experience' },
   { name: 'Projects', href: '#projects' },
+  { name: 'Education', href: '#education' },
   { name: 'Contact', href: '#contact' },
 ];
 
@@ -48,18 +49,6 @@ export default function Navbar() {
           ))}
         </div>
 
-        {/* Action Button (Right) */}
-        <div className="hidden md:flex items-center">
-          <motion.button
-            whileHover={{ scale: 1.05, boxShadow: "0 0 25px rgba(220, 38, 38, 0.4)" }}
-            whileTap={{ scale: 0.95 }}
-            className="px-6 py-2.5 bg-gradient-to-r from-red-600 to-orange-600 text-white hover:shadow-2xl hover:shadow-red-600/50 rounded-full text-sm font-bold flex items-center gap-2 shadow-lg transition-all"
-          >
-            Get Started
-            <ArrowRight className="w-4 h-4" />
-          </motion.button>
-        </div>
-
         {/* Mobile menu button */}
         <div className="md:hidden">
           <button
@@ -93,12 +82,6 @@ export default function Navbar() {
               {link.name}
             </a>
           ))}
-          <div className="pt-4 px-4">
-            <button className="w-full py-3 bg-gradient-to-r from-red-600 to-orange-600 text-white hover:shadow-2xl hover:shadow-red-600/50 rounded-full font-bold flex items-center justify-center gap-2">
-              Get Started
-              <ArrowRight className="w-4 h-4" />
-            </button>
-          </div>
         </div>
       </motion.div>
     </motion.nav>

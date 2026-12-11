@@ -23,7 +23,7 @@ const INFO_BLOCKS = [
   {
     tag: '01 — Specialization',
     title: 'Backend Development',
-    desc: 'RESTful APIs, microservices architecture, database design and optimization for high-traffic systems.',
+    desc: 'Scalable web applications and RESTful APIs with PHP, CodeIgniter, Laravel, and Node.js, backed by well-designed MySQL databases.',
     icon: (
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#e05030" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <polyline points="16 18 22 12 16 6" />
@@ -34,7 +34,7 @@ const INFO_BLOCKS = [
   {
     tag: '02 — Focus Areas',
     title: 'Performance & Scalability',
-    desc: 'System design, caching strategies, query optimization, and cloud infrastructure for production-grade apps.',
+    desc: 'SQL query and workflow optimization, production debugging, and process automation for reliable, high-availability systems.',
     icon: (
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#e05030" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
@@ -44,7 +44,7 @@ const INFO_BLOCKS = [
   {
     tag: '03 — Approach',
     title: 'Clean Code & Collaboration',
-    desc: 'SOLID principles, best practices, code reviews, and async team workflows to ship reliable software.',
+    desc: 'Clean, documented code, code reviews, sprint planning, and close work with designers and frontend teams in Agile setups.',
     icon: (
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#e05030" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
@@ -59,7 +59,7 @@ const INFO_BLOCKS = [
 const SKILL_CARDS = [
   {
     title: 'Backend & APIs',
-    desc: 'Laravel, Node.js, REST, GraphQL, microservices',
+    desc: 'PHP, Laravel, CodeIgniter, Node.js, Express.js, REST',
     icon: (
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#e05030" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <polyline points="16 18 22 12 16 6" />
@@ -79,8 +79,8 @@ const SKILL_CARDS = [
     ),
   },
   {
-    title: 'Cloud & DevOps',
-    desc: 'AWS, Docker, Nginx, CI/CD pipelines',
+    title: 'Cloud & Security',
+    desc: 'AWS fundamentals, web security, vulnerability assessment',
     icon: (
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#e05030" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <rect x="2" y="3" width="20" height="14" rx="2" />
@@ -148,32 +148,60 @@ export default function About() {
                   className="text-base leading-relaxed font-light"
                   style={{ color: 'rgba(255,255,255,0.75)' }}
                 >
-                  I&apos;m a Backend / Full Stack Developer with 3+ years of hands-on experience designing
-                  and implementing robust web applications. My expertise lies in building scalable systems
-                  that prioritize performance, reliability, and user experience.
+                  I&apos;m a Backend Software Developer with 3+ years of experience building scalable,
+                  production-grade web applications and REST APIs. My core stack is PHP, Laravel,
+                  CodeIgniter, MySQL and JavaScript, and I also work with Angular, Next.js and NestJS. I
+                  like designing systems that stay fast and reliable in production.
                 </p>
                 <p
                   className="text-base leading-relaxed font-light"
                   style={{ color: 'rgba(255,255,255,0.75)' }}
                 >
-                  Throughout my career I&apos;ve worked extensively with Laravel, Node.js, and modern cloud
-                  technologies to develop complex systems — from ERP platforms to school management
-                  solutions. I&apos;ve achieved a 25% performance boost in critical systems and consistently
-                  deliver projects exceeding expectations.
+                  At Neologicx, I&apos;ve built and shipped 15+ production systems for clients in mining,
+                  logistics, agri-commodity trading, FMCG manufacturing, dairy and automotive services:
                 </p>
+                <ul className="space-y-3">
+                  {[
+                    'Mining and logistics ERPs that cover payroll, shift and attendance management, fleet compliance, dispatch and inventory.',
+                    'A Razorpay-powered automotive services marketplace with subscriptions and webhooks.',
+                    'A commodity trading platform that keeps a full revision and audit trail.',
+                    'Complaint-management, club-membership and CMS platforms behind Android, iOS and Angular apps.',
+                  ].map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-start gap-3 text-base leading-relaxed font-light"
+                      style={{ color: 'rgba(255,255,255,0.75)' }}
+                    >
+                      <span
+                        className="mt-2.5 w-1.5 h-1.5 flex-shrink-0"
+                        style={{ background: 'linear-gradient(90deg, #e02d1b, #f07030)' }}
+                      />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
                 <p
                   className="text-base leading-relaxed font-light"
                   style={{ color: 'rgba(255,255,255,0.75)' }}
                 >
-                  I believe in writing clean, maintainable code and fostering collaborative development
-                  practices, while continuously staying updated with industry trends.
+                  Before that, at Code Brigade Network and Schoolpad Technologies, I built ERP and school
+                  management systems and designed RESTful APIs for web and mobile apps. I optimized SQL
+                  queries and backend workflows for a 25% performance gain, and the automation work I led
+                  raised team productivity by 15%.
                 </p>
+                {/* <p
+                  className="text-base leading-relaxed font-light"
+                  style={{ color: 'rgba(255,255,255,0.75)' }}
+                >
+                  I hold an Integrated BCA-MCA from Chitkara University. I keep learning across cloud
+                  (AWS), security and full-stack development, always aiming for clean, maintainable code.
+                </p> */}
               </div>
 
               {/* Stats */}
               <div className="grid grid-cols-2 gap-3">
                 {[
-                  { num: '3+', label: 'Years Experience' },
+                  { num: '4+', label: 'Years Experience' },
                   { num: '25%', label: 'Performance Gain' },
                 ].map((s) => (
                   <div
